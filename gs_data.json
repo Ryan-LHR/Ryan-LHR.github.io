@@ -1,7 +1,7 @@
 {
   "scholar_id": "wr2qnW0AAAAJ",
   "name": "Haoran Li",
-  "updated": "2026-11-28T16:40:41+00:00",
+  "updated": "2026-11-29T16:47:19+00:00",
   "citedby": 23,
   "publications": {
     "wr2qnW0AAAAJ:9yKSN-GCB0IC": {
@@ -50,6 +50,13 @@
       "author_pub_id": "wr2qnW0AAAAJ:Tyk-4Ss8FVUC",
       "bib": {
         "title": "When Ambiguity Meets Atypicality: Dual-Perspective Test Input Prioritization for DNNs"
+      },
+      "num_citations": 0
+    },
+    "wr2qnW0AAAAJ:W7OEmFMy1HYC": {
+      "author_pub_id": "wr2qnW0AAAAJ:W7OEmFMy1HYC",
+      "bib": {
+        "title": "CRICO: A Certified Robustness Framework via Input-Dependent Covariance Optimization"
       },
       "num_citations": 0
     }
