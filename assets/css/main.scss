@@ -120,7 +120,8 @@
 }
 
 .paper-code,
-.paper-link {
+.paper-link,
+.paper-website {
     display: inline-flex;
     align-items: center;
     gap: 10px;
@@ -133,6 +134,7 @@
 }
 
 .page__content .repo-stars,
+.page__content .website-badge,
 .page__content #total_cit:not([hidden]),
 .page__content .show_paper_citations:not([hidden]) {
     display: inline-flex;

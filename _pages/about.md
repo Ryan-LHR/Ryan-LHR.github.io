@@ -65,6 +65,10 @@ I am a Ph.D. candidate in Systems Engineering at Beihang University, advised by 
 <span class="paper-code">
 <a href="https://github.com/Ryan-LHR/DuFP"><strong>Code</strong></a>
 <a class="repo-stars" href="https://github.com/Ryan-LHR/DuFP/stargazers" aria-label="DuFP GitHub stars"><img src="https://img.shields.io/github/stars/Ryan-LHR/DuFP?style=social" alt="DuFP GitHub stars" height="20" loading="lazy" decoding="async"></a>
+</span> |
+<span class="paper-website">
+<a href="https://ryan-lhr.github.io/DuFP/"><strong>Website</strong></a>
+<a class="website-badge" href="https://ryan-lhr.github.io/DuFP/"><img src="{{ '/images/website-open.svg' | relative_url }}" alt="Open the DuFP website" width="57" height="20" decoding="async"></a>
 </span>
 </span>
 
