@@ -1,7 +1,7 @@
 {
   "scholar_id": "wr2qnW0AAAAJ",
   "name": "Haoran Li",
-  "updated": "2026-12-18T14:46:08+00:00",
+  "updated": "2026-12-19T13:54:44+00:00",
   "citedby": 23,
   "publications": {
     "wr2qnW0AAAAJ:9yKSN-GCB0IC": {
@@ -39,13 +39,6 @@
       },
       "num_citations": 1
     },
-    "wr2qnW0AAAAJ:zYLM7Y9cAGgC": {
-      "author_pub_id": "wr2qnW0AAAAJ:zYLM7Y9cAGgC",
-      "bib": {
-        "title": "A slice-level software vulnerability detection method based on hyperbolic gated graph neural network"
-      },
-      "num_citations": 0
-    },
     "wr2qnW0AAAAJ:Tyk-4Ss8FVUC": {
       "author_pub_id": "wr2qnW0AAAAJ:Tyk-4Ss8FVUC",
       "bib": {
@@ -57,6 +50,13 @@
       "author_pub_id": "wr2qnW0AAAAJ:W7OEmFMy1HYC",
       "bib": {
         "title": "CRICO: A Certified Robustness Framework via Input-Dependent Covariance Optimization"
+      },
+      "num_citations": 0
+    },
+    "wr2qnW0AAAAJ:zYLM7Y9cAGgC": {
+      "author_pub_id": "wr2qnW0AAAAJ:zYLM7Y9cAGgC",
+      "bib": {
+        "title": "A slice-level software vulnerability detection method based on hyperbolic gated graph neural network"
       },
       "num_citations": 0
     }
