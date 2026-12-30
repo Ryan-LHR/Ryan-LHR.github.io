@@ -38,7 +38,7 @@ I am a Ph.D. candidate in Systems Engineering at Beihang University, advised by 
 </span> |
 <span class="paper-code">
 <a href="https://github.com/AnonymousSE4AI/SMiR"><strong>Code</strong></a>
-<a class="repo-stars" href="https://github.com/AnonymousSE4AI/SMiR/stargazers" aria-label="SMiR GitHub stars"><img src="https://img.shields.io/github/stars/AnonymousSE4AI/SMiR?style=social" alt="SMiR GitHub stars" height="20" loading="lazy" decoding="async"></a>
+<a class="repo-stars" href="https://github.com/AnonymousSE4AI/SMiR" aria-label="SMiR GitHub stars"><img src="https://img.shields.io/github/stars/AnonymousSE4AI/SMiR?style=social" alt="SMiR GitHub stars" height="20" loading="lazy" decoding="async"></a>
 </span>
 </span>
 
@@ -65,7 +65,7 @@ I am a Ph.D. candidate in Systems Engineering at Beihang University, advised by 
 </span> |
 <span class="paper-code">
 <a href="https://github.com/Ryan-LHR/DuFP"><strong>Code</strong></a>
-<a class="repo-stars" href="https://github.com/Ryan-LHR/DuFP/stargazers" aria-label="DuFP GitHub stars"><img src="https://img.shields.io/github/stars/Ryan-LHR/DuFP?style=social" alt="DuFP GitHub stars" height="20" loading="lazy" decoding="async"></a>
+<a class="repo-stars" href="https://github.com/Ryan-LHR/DuFP" aria-label="DuFP GitHub stars"><img src="https://img.shields.io/github/stars/Ryan-LHR/DuFP?style=social" alt="DuFP GitHub stars" height="20" loading="lazy" decoding="async"></a>
 </span> |
 <span class="paper-website">
 <a href="https://ryan-lhr.github.io/DuFP/"><strong>Website</strong></a>
@@ -98,7 +98,7 @@ I am a Ph.D. candidate in Systems Engineering at Beihang University, advised by 
 </span> |
 <span class="paper-code">
 <a href="https://github.com/Ryan-LHR/ReMaP"><strong>Code</strong></a>
-<a class="repo-stars" href="https://github.com/Ryan-LHR/ReMaP/stargazers" aria-label="ReMaP GitHub stars"><img src="https://img.shields.io/github/stars/Ryan-LHR/ReMaP?style=social" alt="ReMaP GitHub stars" height="20" loading="lazy" decoding="async"></a>
+<a class="repo-stars" href="https://github.com/Ryan-LHR/ReMaP" aria-label="ReMaP GitHub stars"><img src="https://img.shields.io/github/stars/Ryan-LHR/ReMaP?style=social" alt="ReMaP GitHub stars" height="20" loading="lazy" decoding="async"></a>
 </span> |
 <span class="paper-website">
 <a href="https://ryan-lhr.github.io/ReMaP/"><strong>Website</strong></a>
@@ -171,7 +171,7 @@ I am a Ph.D. candidate in Systems Engineering at Beihang University, advised by 
       <div class="project-name">
         <a href="https://github.com/Ryan-LHR/Awesome-DNN-Testing-And-Repair"><strong>Awesome DNN Testing and Repair</strong></a>
         <span class="project-links">
-          <a class="repo-stars" href="https://github.com/Ryan-LHR/Awesome-DNN-Testing-And-Repair/stargazers" aria-label="Awesome DNN Testing and Repair GitHub stars"><img src="https://img.shields.io/github/stars/Ryan-LHR/Awesome-DNN-Testing-And-Repair?style=social" alt="Awesome DNN Testing and Repair GitHub stars" height="20" loading="lazy" decoding="async"></a>
+          <a class="repo-stars" href="https://github.com/Ryan-LHR/Awesome-DNN-Testing-And-Repair" aria-label="Awesome DNN Testing and Repair GitHub stars"><img src="https://img.shields.io/github/stars/Ryan-LHR/Awesome-DNN-Testing-And-Repair?style=social" alt="Awesome DNN Testing and Repair GitHub stars" height="20" loading="lazy" decoding="async"></a>
           <a class="project-browse" href="{{ dnn_paper_browser }}"><i class="fas fa-globe" aria-hidden="true"></i> Browse Papers</a>
         </span>
       </div>

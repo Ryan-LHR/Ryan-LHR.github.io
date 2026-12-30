@@ -430,6 +430,13 @@
     }
 }
 
+@include breakpoint($medium) {
+    // Match the desktop smooth-scroll offset when opening the News URL directly.
+    #-news {
+        scroll-margin-top: 20px;
+    }
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 
