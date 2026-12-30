@@ -14,7 +14,7 @@ I am a Ph.D. candidate in Systems Engineering at Beihang University, advised by 
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉 Our preprint *From Self-Assessment to Reference Guidance: Test Input Prioritization for DNNs with Foundation Models* (**ReMaP**) is now available on **[arXiv](https://arxiv.org/abs/2612.41989)**!
+- *2026.12*: &nbsp;🎉 Our preprint *From Self-Assessment to Reference Guidance: Test Input Prioritization for DNNs with Foundation Models (ReMaP)* is now available on **arXiv**!
 - *2026.06*: &nbsp;🎉 Our paper on *When Ambiguity Meets Atypicality: Dual-Perspective Test Input Prioritization for DNNs (DuFP)* has been **directly accepted** by **ASE 2026** (115/1,236 reviewed submissions, top 9.3%)!
 - *2025.09*: &nbsp;🎉 Our paper on *SMiR: Minimizing Side-Effects in Repairing Specific Misclassifications for Deep Neural Networks* has been accepted by **TOSEM**! This is the first TOSEM paper in our group!
 
@@ -94,7 +94,8 @@ I am a Ph.D. candidate in Systems Engineering at Beihang University, advised by 
 
 <span class="paper-resources">
 <span class="paper-link">
-<a href="https://arxiv.org/abs/2612.41989"><strong>arXiv</strong></a>
+<a href="https://arxiv.org/abs/2612.41989"><strong>Paper</strong></a>
+<a class="show_paper_citations" data-paper-title="From Self-Assessment to Reference Guidance: Test Input Prioritization for DNNs with Foundation Models" hidden><img class="citation-badge" alt="" height="20" decoding="async"></a>
 </span> |
 <span class="paper-code">
 <a href="https://github.com/Ryan-LHR/ReMaP"><strong>Code</strong></a>

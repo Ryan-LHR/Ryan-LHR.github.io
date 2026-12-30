@@ -62,16 +62,34 @@ async function render(data, options = {}) {
     return { elements, total };
 }
 
-test('two real title selectors; counts work without the optional total element', async () => {
-    assert.equal(titles.length, 2);
+test('all three paper badges work without the optional total element', async () => {
+    assert.equal(titles.length, 3);
     const { elements } = await render(fixture());
-    assert.equal(elements[0].hidden, false);
+    assert.ok(elements.every(element => !element.hidden));
     assert.equal(new URL(elements[0].badge.src).pathname, '/badge/Citations-7-blue');
     assert.equal(new URL(elements[1].badge.src).pathname, '/badge/Citations-0-blue');
     assert.equal(new URL(elements[0].badge.src).searchParams.get('style'), 'social');
     assert.equal(new URL(elements[0].badge.src).searchParams.get('logo'), 'googlescholar');
     assert.equal(new URL(elements[0].href).searchParams.get('citation_for_view'), scholarId + ':test-0');
     assert.match(elements[0].title, /updated 2026-10-30/);
+});
+
+test('ReMaP stays hidden until a Scholar update supplies its record, even if the count is zero', async () => {
+    const id = scholarId + ':test-2';
+    const fallback = fixture();
+    delete fallback.publications[id];
+    const { elements } = await render(fallback);
+    assert.equal(elements[2].hidden, true);
+    assert.equal(elements[2].badge.src, undefined);
+
+    const remote = fixture();
+    remote.updated = '2026-10-31T00:00:00Z';
+    remote.publications[id].bib.title = 'From Self-Assessment to Reference Guidance: Test Input Prioritization for DNNs with Foundation Models';
+    const updated = await render(remote, { fallback });
+    const remap = updated.elements[2];
+    assert.equal(remap.hidden, false);
+    assert.match(remap.badge.src, /Citations-0-blue/);
+    assert.equal(new URL(remap.href).searchParams.get('citation_for_view'), id);
 });
 
 test('the homepage does not render a total citation badge', () => {
@@ -139,7 +157,7 @@ test('wrong profile, wrong paper ID, or invalid timestamp stay hidden', async ()
     }
 });
 
-test('HTTP errors, invalid JSON, and network failures keep both badges hidden', async () => {
+test('HTTP errors, invalid JSON, and network failures keep all badges hidden', async () => {
     for (const options of [{ ok: false }, { fail: true }, { invalidJson: true }]) {
         const { elements } = await render(fixture(), options);
         assert.ok(elements.every(element => element.hidden));
@@ -187,10 +205,11 @@ test('only newer valid per-paper data replaces the fallback, in either arrival o
     assert.match(elements[0].badge.src, /Citations-7-blue/);
 });
 
-test('the checked-in snapshot resolves both real paper titles and IDs', async () => {
+test('the checked-in snapshot resolves SMiR and DuFP titles and IDs', async () => {
     const snapshot = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/google-scholar-stats.json'), 'utf8'));
     const { elements } = await render(null, { fail: true, fallback: snapshot });
-    assert.ok(elements.every(element => !element.hidden));
+    assert.equal(elements[0].hidden, false);
+    assert.equal(elements[1].hidden, false);
     assert.equal(new URL(elements[0].href).searchParams.get('citation_for_view'), scholarId + ':qjMakFHDy7sC');
     assert.equal(new URL(elements[1].href).searchParams.get('citation_for_view'), scholarId + ':Tyk-4Ss8FVUC');
 });
