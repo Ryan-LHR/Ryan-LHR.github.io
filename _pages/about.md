@@ -14,6 +14,7 @@ I am a Ph.D. candidate in Systems Engineering at Beihang University, advised by 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Our preprint *From Self-Assessment to Reference Guidance: Test Input Prioritization for DNNs with Foundation Models* (**ReMaP**) is now available on **[arXiv](https://arxiv.org/abs/2612.41989)**!
 - *2026.06*: &nbsp;🎉 Our paper on *When Ambiguity Meets Atypicality: Dual-Perspective Test Input Prioritization for DNNs (DuFP)* has been **directly accepted** by **ASE 2026** (115/1,236 reviewed submissions, top 9.3%)!
 - *2025.09*: &nbsp;🎉 Our paper on *SMiR: Minimizing Side-Effects in Repairing Specific Misclassifications for Deep Neural Networks* has been accepted by **TOSEM**! This is the first TOSEM paper in our group!
 
@@ -80,6 +81,35 @@ I am a Ph.D. candidate in Systems Engineering at Beihang University, advised by 
 </div>
 
 
+
+<span class='anchor' id='remap'></span>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><a href="{{ '/images/remap_workflow.png' | relative_url }}" aria-label="View the ReMaP method overview"><img src="{{ '/images/remap_workflow.png' | relative_url }}" alt="Overview of ReMaP: reference geometry adaptation, uncertainty estimation, and reliability-guided fusion" width="100%" loading="lazy" decoding="async"></a></div></div>
+<div class='paper-box-text' markdown="1">
+[From Self-Assessment to Reference Guidance: Test Input Prioritization for DNNs with Foundation Models](https://arxiv.org/abs/2612.41989)
+
+**Haoran Li**, Entong Liu, Shihai Wang, Jialuo Chen, Guiren Zhan, Wenjing Zhu, Jiahou Li, Lunjie Gao
+
+**arXiv preprint, 2026**
+
+<span class="paper-resources">
+<span class="paper-link">
+<a href="https://arxiv.org/abs/2612.41989"><strong>arXiv</strong></a>
+</span> |
+<span class="paper-code">
+<a href="https://github.com/Ryan-LHR/ReMaP"><strong>Code</strong></a>
+<a class="repo-stars" href="https://github.com/Ryan-LHR/ReMaP/stargazers" aria-label="ReMaP GitHub stars"><img src="https://img.shields.io/github/stars/Ryan-LHR/ReMaP?style=social" alt="ReMaP GitHub stars" height="20" loading="lazy" decoding="async"></a>
+</span> |
+<span class="paper-website">
+<a href="https://ryan-lhr.github.io/ReMaP/"><strong>Website</strong></a>
+<a class="website-badge" href="https://ryan-lhr.github.io/ReMaP/"><img src="{{ '/images/website-open.svg' | relative_url }}" alt="Open the ReMaP website" width="57" height="20" decoding="async"></a>
+</span>
+</span>
+
+- We propose **ReMaP**, a test input prioritization approach that uses a pretrained foundation model to complement the self-assessment of the model under test (DUT). ReMaP adapts the reference feature geometry to task-specific class distinctions at global and within-class levels, then combines uncertainty estimates from the DUT and reference spaces according to reference classification reliability. Across seven datasets spanning three modalities and nominal, corrupted, and adversarial scenarios, ReMaP achieves the highest APFD in 16 of 17 settings, with relative APFD improvements of 7.0%–54.8% over the strongest baselines. It also improves test input selection under fixed labeling budgets.
+
+</div>
+</div>
 
 ## All Publications
 
