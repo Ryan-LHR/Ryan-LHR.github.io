@@ -1,8 +1,8 @@
 {
   "scholar_id": "wr2qnW0AAAAJ",
   "name": "Haoran Li",
-  "updated": "2027-01-01T03:02:37+00:00",
-  "citedby": 23,
+  "updated": "2027-01-01T16:27:31+00:00",
+  "citedby": 25,
   "publications": {
     "wr2qnW0AAAAJ:9yKSN-GCB0IC": {
       "author_pub_id": "wr2qnW0AAAAJ:9yKSN-GCB0IC",
@@ -11,6 +11,13 @@
       },
       "num_citations": 18
     },
+    "wr2qnW0AAAAJ:qjMakFHDy7sC": {
+      "author_pub_id": "wr2qnW0AAAAJ:qjMakFHDy7sC",
+      "bib": {
+        "title": "SMiR: Minimizing Side Effects in Repairing Specific Misclassifications for Deep Neural Networks"
+      },
+      "num_citations": 2
+    },
     "wr2qnW0AAAAJ:d1gkVwhDpl0C": {
       "author_pub_id": "wr2qnW0AAAAJ:d1gkVwhDpl0C",
       "bib": {
@@ -18,10 +25,10 @@
       },
       "num_citations": 2
     },
-    "wr2qnW0AAAAJ:qjMakFHDy7sC": {
-      "author_pub_id": "wr2qnW0AAAAJ:qjMakFHDy7sC",
+    "wr2qnW0AAAAJ:Tyk-4Ss8FVUC": {
+      "author_pub_id": "wr2qnW0AAAAJ:Tyk-4Ss8FVUC",
       "bib": {
-        "title": "SMiR: Minimizing Side Effects in Repairing Specific Misclassifications for Deep Neural Networks"
+        "title": "When Ambiguity Meets Atypicality: Dual-Perspective Test Input Prioritization for DNNs"
       },
       "num_citations": 1
     },
@@ -50,13 +57,6 @@
       "author_pub_id": "wr2qnW0AAAAJ:YsMSGLbcyi4C",
       "bib": {
         "title": "From Self-Assessment to Reference Guidance: Test Input Prioritization for DNNs with Foundation Models"
-      },
-      "num_citations": 0
-    },
-    "wr2qnW0AAAAJ:Tyk-4Ss8FVUC": {
-      "author_pub_id": "wr2qnW0AAAAJ:Tyk-4Ss8FVUC",
-      "bib": {
-        "title": "When Ambiguity Meets Atypicality: Dual-Perspective Test Input Prioritization for DNNs"
       },
       "num_citations": 0
     },
