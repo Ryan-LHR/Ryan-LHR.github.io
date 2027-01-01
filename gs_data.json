@@ -1,7 +1,7 @@
 {
   "scholar_id": "wr2qnW0AAAAJ",
   "name": "Haoran Li",
-  "updated": "2026-12-31T16:03:11+00:00",
+  "updated": "2027-01-01T03:02:37+00:00",
   "citedby": 23,
   "publications": {
     "wr2qnW0AAAAJ:9yKSN-GCB0IC": {
@@ -43,6 +43,13 @@
       "author_pub_id": "wr2qnW0AAAAJ:zYLM7Y9cAGgC",
       "bib": {
         "title": "A slice-level software vulnerability detection method based on hyperbolic gated graph neural network"
+      },
+      "num_citations": 0
+    },
+    "wr2qnW0AAAAJ:YsMSGLbcyi4C": {
+      "author_pub_id": "wr2qnW0AAAAJ:YsMSGLbcyi4C",
+      "bib": {
+        "title": "From Self-Assessment to Reference Guidance: Test Input Prioritization for DNNs with Foundation Models"
       },
       "num_citations": 0
     },
