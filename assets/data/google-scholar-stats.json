@@ -1,8 +1,8 @@
 {
   "scholar_id": "wr2qnW0AAAAJ",
   "name": "Haoran Li",
-  "updated": "2026-10-30T10:38:37+00:00",
-  "citedby": 22,
+  "updated": "2027-01-01T03:02:37+00:00",
+  "citedby": 23,
   "publications": {
     "wr2qnW0AAAAJ:9yKSN-GCB0IC": {
       "author_pub_id": "wr2qnW0AAAAJ:9yKSN-GCB0IC",
@@ -25,12 +25,33 @@
       },
       "num_citations": 1
     },
+    "wr2qnW0AAAAJ:Y0pCki6q_DkC": {
+      "author_pub_id": "wr2qnW0AAAAJ:Y0pCki6q_DkC",
+      "bib": {
+        "title": "AARN3: A software defect prediction model using atomic association rule networks based on three distinct minimum support thresholds"
+      },
+      "num_citations": 1
+    },
     "wr2qnW0AAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "wr2qnW0AAAAJ:UeHWp8X0CEIC",
       "bib": {
         "title": "Generating adversarial samples based on the attack robust training model"
       },
       "num_citations": 1
+    },
+    "wr2qnW0AAAAJ:zYLM7Y9cAGgC": {
+      "author_pub_id": "wr2qnW0AAAAJ:zYLM7Y9cAGgC",
+      "bib": {
+        "title": "A slice-level software vulnerability detection method based on hyperbolic gated graph neural network"
+      },
+      "num_citations": 0
+    },
+    "wr2qnW0AAAAJ:YsMSGLbcyi4C": {
+      "author_pub_id": "wr2qnW0AAAAJ:YsMSGLbcyi4C",
+      "bib": {
+        "title": "From Self-Assessment to Reference Guidance: Test Input Prioritization for DNNs with Foundation Models"
+      },
+      "num_citations": 0
     },
     "wr2qnW0AAAAJ:Tyk-4Ss8FVUC": {
       "author_pub_id": "wr2qnW0AAAAJ:Tyk-4Ss8FVUC",
@@ -39,17 +60,10 @@
       },
       "num_citations": 0
     },
-    "wr2qnW0AAAAJ:Y0pCki6q_DkC": {
-      "author_pub_id": "wr2qnW0AAAAJ:Y0pCki6q_DkC",
+    "wr2qnW0AAAAJ:W7OEmFMy1HYC": {
+      "author_pub_id": "wr2qnW0AAAAJ:W7OEmFMy1HYC",
       "bib": {
-        "title": "AARN3: A software defect prediction model using atomic association rule networks based on three distinct minimum support thresholds"
-      },
-      "num_citations": 0
-    },
-    "wr2qnW0AAAAJ:zYLM7Y9cAGgC": {
-      "author_pub_id": "wr2qnW0AAAAJ:zYLM7Y9cAGgC",
-      "bib": {
-        "title": "A slice-level software vulnerability detection method based on hyperbolic gated graph neural network"
+        "title": "CRICO: A Certified Robustness Framework via Input-Dependent Covariance Optimization"
       },
       "num_citations": 0
     }
